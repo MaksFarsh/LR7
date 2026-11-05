@@ -33,7 +33,7 @@ void main() {
 			printf("Это клавиша 7", num);
 			break;
 		case 8:
-			printf("Это клавиша 3", num);
+			printf("Это клавиша 8", num);
 			break;
 		case 9:
 			printf("Это клавиша 9", num);
