@@ -5,47 +5,41 @@
 void main() {
 	setlocale(LC_ALL, "RUS");
 	int num;
-	puts("Введите число: ");
+	puts("Нажмите цифровую клавишу");
 	scanf("%d", &num);
 	switch (num) {
+		case 0:
+			printf("Это клавиша 0", num);
+			break;
 		case 1:
-			printf("I - римская цифра %d", num);
+			printf("Это клавиша 1", num);
 			break;
 		case 2:
-			printf("II - римская цифра %d", num);
+			printf("Это клавиша 2", num);
 			break;
 		case 3:
-			printf("III - римская цифра %d", num);
+			printf("Это клавиша 3", num);
 			break;
 		case 4:
-			printf("IV - римская цифра %d", num);
+			printf("Это клавиша 4", num);
 			break;
 		case 5:
-			printf("V - римская цифра %d", num);
+			printf("Это клавиша 5", num);
 			break;
 		case 6:
-			printf("VI - римская цифра %d", num);
+			printf("Это клавиша 6", num);
 			break;
 		case 7:
-			printf("VII- римская цифра %d", num);
+			printf("Это клавиша 7", num);
 			break;
 		case 8:
-			printf("VIII - римская цифра %d", num);
+			printf("Это клавиша 3", num);
 			break;
 		case 9:
-			printf("IX - римская цифра %d", num);
-			break;
-		case 10:
-			printf("X - римская цифра %d", num);
-			break;
-		case 11:
-			printf("XI - римская цифра %d", num);
-			break;
-		case 12:
-			printf("XII - римская цифра %d", num);
+			printf("Это клавиша 9", num);
 			break;
 		default:
-			printf("Данного числа нет в диапазоне(");
+			printf("Это не цифровая клавиша");
 			break;
 	}
 }
